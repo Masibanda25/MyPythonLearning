@@ -1,0 +1,12 @@
+guests=['muriel','tinashe','leonard','tiara']
+print("Dear guests, I have found a bigger table, so I can invite 3 more guests.")
+guests.insert(0,'john')
+guests.insert(2,'anna')
+guests.append('peter')
+print("Dear " + guests[0].title() + ", you are invited to dinner on Sunday.")
+print("Dear " + guests[1].title() + ", you are invited to dinner on Sunday.")
+print("Dear " + guests[2].title() + ", you are invited to dinner on Sunday.")
+print("Dear " + guests[3].title() + ", you are invited to dinner on Sunday.")
+print("Dear " + guests[4].title() + ", you are invited to dinner on Sunday.")
+print("Dear " + guests[5].title() + ", you are invited to dinner on Sunday.")
+print("Dear " + guests[6].title() + ", you are invited to dinner on Sunday.")
